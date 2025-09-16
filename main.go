@@ -56,7 +56,7 @@ func main() {
 	s.GET("/swagger/*any", ginSwagger.WrapHandler(swaggerFiles.Handler))
 
 	srv := &http.Server{
-		Addr:    ":8080",
+		Addr:    ":8000",
 		Handler: s,
 	}
 	go func() {
